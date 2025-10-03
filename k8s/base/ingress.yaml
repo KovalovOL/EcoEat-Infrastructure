@@ -17,3 +17,11 @@ spec:
             name: llm-service
             port:
               number: 80
+
+      - path: /user-service(/|$)(.*)
+        pathType: ImplementationSpecific
+        backend:
+          service:
+            name: user-service
+            port:
+              number: 30080
